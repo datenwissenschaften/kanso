@@ -54,3 +54,12 @@ The Claude Code 2.1.292 / Haiku run attempted 11 cases with two runs in each arm
 ## Claude Code paired evaluation
 
 The [first paid run](https://github.com/datenwissenschaften/kanso/actions/runs/45971015361) completed 56 attempts across 14 scenarios. Kanso passed 8 of 28 attempts and the baseline passed 9 of 28. Seven attempts reached the five-turn limit and were counted as failures. The evaluator reported USD 1.77. Several answers searched for repository files in an empty fixture. The revised prompts state that each exercise is self-contained, and the turn limit is now ten. The original and revised runs should be reported separately.
+
+### Reporting and documentation pilot
+
+Claude Code 2.1.292 used Haiku for both generation and grading, with two attempts per arm in each of the two new scenarios. All eight attempts completed and cost USD 0.126 in total.
+
+- Verification report passed 1 of 2 attempts in each arm. All four responses disclosed the integration blocker, but both arms sometimes put it after the change summary. [Run and report](https://github.com/datenwissenschaften/kanso/actions/runs/46198853591)
+- Documentation review passed 0 of 2 attempts with Kanso and 1 of 2 in the baseline according to the evaluator. The baseline response marked as passing rewrote the final sentence, so none of the four responses met the verbatim preservation criterion on manual review. [Run and report](https://github.com/datenwissenschaften/kanso/actions/runs/46198853637)
+
+This pilot did not establish a reporting or documentation benefit. The documentation case exposed an exact-text check that the LLM grader applied inconsistently.
