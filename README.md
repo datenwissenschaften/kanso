@@ -8,7 +8,7 @@
 
 Kanso gives coding agents a clear engineering brief for software, analytics, data science, and AI products. Reuse what works, prove the behavior, and ship the smallest safe change.
 
-**5 language profiles · 6 documented agents · 14 evaluation scenarios**
+**5 language profiles · 6 documented agents · 16 evaluation scenarios**
 
 [Install](#installation) · [Read the skill](skills/kanso/SKILL.md) · [Data and AI playbook](skills/kanso/references/data-and-ai.md)
 
