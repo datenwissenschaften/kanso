@@ -35,20 +35,48 @@ jobs:
         run: |
           test -n "$ANTHROPIC_API_KEY"
           mkdir -p "$RUNNER_TEMP/kanso-eval"
+          runs=2
+          results="$RUNNER_TEMP/kanso-eval/results.json"
+          expected_cases=$(find tests/scenarios -name prompt.md | wc -l)
           args=(
-            --eval-dir tests/scenarios --runs 2
+            --eval-dir tests/scenarios --runs "$runs" --threshold 0
             --model haiku --judge-model haiku --concurrency 2 --max-cost-usd 3
             --ablation with-without --no-publish --trust-plugin
             --output-dir "$RUNNER_TEMP/kanso-eval"
-            --json "$RUNNER_TEMP/kanso-eval/results.json"
+            --json "$results"
             --report "$RUNNER_TEMP/kanso-eval/report.html"
           )
           if [[ -n "$SCENARIO" ]]; then
             [[ "$SCENARIO" =~ ^[a-z][a-z-]*$ ]]
             test -f "tests/scenarios/$SCENARIO/prompt.md"
             args+=(--case "$SCENARIO")
+            expected_cases=1
           fi
           npm exec --yes --package=@anthropic-ai/claude-code@2.1.292 -- claude plugin eval . "${args[@]}"
+          # Scenario scores are experiment results. Missing or errored results fail the workflow.
+          test -s "$RUNNER_TEMP/kanso-eval/report.html"
+          jq -e --argjson runs "$runs" --argjson cases "$expected_cases" '
+            .partial == false and
+            $cases > 0 and (.cases | length) == $cases and
+            all(.cases[];
+              ([.graders[] | select(.type == "llm") | .name]) as $llm |
+              [ .arms.with, .arms.without ] |
+              all(.[]; length == $runs and all(.[];
+                has("error") and .error == null and .skippedPaidGraders == false and
+                ([.graders[] | select((.judgeVotes // []) | length == 3) | .name] | sort) == ($llm | sort)
+              ))
+            )
+          ' "$results" >/dev/null || {
+            echo "::error::Evaluation did not produce complete, error-free results. See the uploaded report."
+            exit 1
+          }
+          jq -r '
+            "### Paired evaluation scores",
+            "",
+            "| Scenario | With Kanso | Baseline |",
+            "| --- | ---: | ---: |",
+            (.cases[] | "| \(.name) | \(.aggregates.passRate * 100)% | \(.aggregates.passRateWithout * 100)% |")
+          ' "$results" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         if: always()
         with:

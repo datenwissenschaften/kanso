@@ -33,6 +33,8 @@ claude plugin eval . --eval-dir tests/scenarios --runs 2 --ablation with-without
 
 These cases assess decisions from self-contained prompts. Use working repository fixtures to measure generated code and executed tests.
 
+In GitHub Actions, a successful Agent evaluation run means both arms completed and every result was graded. Read the job summary and report for pass rates. Low scores are recorded as findings, and incomplete runs or grader errors fail the workflow.
+
 Run each selected task several times in fresh sessions from the same fixture revision. Hold the prompt, model, tools, and permissions fixed. Toggle only the skill and its activation instruction. Record the number of tasks and runs, including blocked runs and failures.
 
 Compare elapsed time, added and deleted production lines, input and output tokens, and cost where the client reports it. Define risky behaviors in the grading criteria before running the tasks. Report the fraction of those behaviors with a passing test and the fraction of runs that satisfy the acceptance criteria alongside efficiency figures. Report missing measurements and link the run evidence for any published results.
