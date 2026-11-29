@@ -8,6 +8,8 @@
 
 Kanso gives coding agents a clear engineering brief for software, analytics, data science, and AI products. Reuse what works, prove the behavior, and ship the smallest safe change.
 
+The [shared skill](skills/kanso/SKILL.md#companion-guidance) gives every supported agent guidance on keeping changes small, designing interfaces, debugging failures, testing invariants, and reporting what was verified.
+
 **5 language profiles · 6 documented agents · 16 evaluation scenarios**
 
 [Install](#installation) · [Read the skill](skills/kanso/SKILL.md) · [Data and AI playbook](skills/kanso/references/data-and-ai.md)
