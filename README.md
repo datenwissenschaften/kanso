@@ -111,6 +111,8 @@ For agents without native skill discovery, use the same block in their persisten
 
 ### Update or remove
 
+Each push to `main` builds a versioned prerelease in the [Quality workflow](https://github.com/datenwissenschaften/kanso/actions/workflows/quality.yml). CI uses the highest change level since the latest reachable release tag. A Conventional Commit with `!` or a `BREAKING CHANGE` footer selects a major bump, `feat:` selects minor, and other commits select patch. Download the ZIP or npm archive from the run’s `kanso-distribution` artifact. Stable releases are published from version tags.
+
 Use the agent's plugin manager to update or uninstall a plugin. For a manual install, review local changes before replacing the `kanso` folder. To uninstall, remove that folder and its instruction block. If you use a development symlink or junction, remove only the link.
 
 Contributors can link an existing clone into the same skills directory for live updates. Keep the released archive as the source for regular installations.

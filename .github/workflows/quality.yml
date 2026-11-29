@@ -102,19 +102,42 @@ jobs:
           "$tools/gitleaks" git --redact --log-opts=--all
           "$tools/gitleaks" dir --redact .
       - name: Build and inspect distribution archives
+        env:
+          BUILD_PRERELEASE: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' && 'true' || 'false' }}
         run: |
           version="$(node -p 'require("./package.json").version')"
+          archive=kanso.zip
+          if [[ "$BUILD_PRERELEASE" == true ]]; then
+            release="$(git describe --tags --abbrev=0 --match 'v[0-9]*.[0-9]*.[0-9]*' --exclude '*-*')"
+            [[ "$release" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+            IFS=. read -r major minor patch <<< "${release#v}"
+            subjects="$(git log --format=%s "$release..HEAD")"
+            messages="$(git log --format=%b "$release..HEAD")"
+            if grep -Eq '^[[:alnum:]_-]+(\([^)]*\))?!:' <<< "$subjects" ||
+               grep -Eq '^BREAKING[ -]CHANGE:' <<< "$messages"; then
+              version="$((major + 1)).0.0"
+            elif grep -Eq '^feat(\([^)]*\))?:' <<< "$subjects"; then
+              version="$major.$((minor + 1)).0"
+            elif [[ -n "$subjects" ]]; then
+              version="$major.$minor.$((patch + 1))"
+            else
+              version="${release#v}"
+            fi
+            version="$version-ci.$GITHUB_RUN_NUMBER"
+            npm version "$version" --no-git-tag-version --ignore-scripts
+            archive="kanso-$version.zip"
+          fi
           stage="$(mktemp -d)"
           mkdir -p dist
           cp -R skills/kanso "$stage/"
           cp LICENSE "$stage/kanso/"
           epoch="$(git show -s --format=%ct HEAD)"
           find "$stage/kanso" -exec touch -d "@$epoch" {} +
-          (cd "$stage" && find kanso -type f | LC_ALL=C sort | TZ=UTC zip -Xq "$GITHUB_WORKSPACE/dist/kanso.zip" -@)
+          (cd "$stage" && find kanso -type f | LC_ALL=C sort | TZ=UTC zip -Xq "$GITHUB_WORKSPACE/dist/$archive" -@)
           npm pack --ignore-scripts --pack-destination dist
           tar -xzf "dist/kanso-skill-$version.tgz" -C "$stage"
-          unzip -t dist/kanso.zip
-          unzip -q dist/kanso.zip -d "$stage/extracted"
+          unzip -t "dist/$archive"
+          unzip -q "dist/$archive" -d "$stage/extracted"
           diff -r skills/kanso "$stage/package/skills/kanso"
           cmp LICENSE "$stage/package/LICENSE"
           diff -r "$stage/kanso" "$stage/extracted/kanso"
@@ -122,7 +145,7 @@ jobs:
         with:
           name: kanso-distribution
           path: |
-            dist/kanso.zip
+            dist/kanso*.zip
             dist/kanso-skill-*.tgz
           if-no-files-found: error
           retention-days: 7
