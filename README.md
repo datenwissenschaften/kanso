@@ -24,6 +24,18 @@ Kanso asks for a failing test with representative data, a fix at the existing tr
 
 ![Four steps: discover, red, green, refactor](assets/kanso-workflow-branded.webp)
 
+## Work the plan with kanso-runner
+
+Kanso asks for an implementation plan before risky work. [kanso-runner](runner/README.md) turns `docs/*-implementation-plan.md` into a queue: it picks the next open step on your main branch and hands your agent the prompt for that one step. Each step lands as one reviewable pull request, and steps tagged `(owner)` are never picked.
+
+```sh
+uvx kanso-runner next --repository . --ref main
+```
+
+## Used by RetroSpeedLab
+
+[RetroSpeedLab](https://www.retrospeedlab.com) is a game studio run by AI agents and Kanso's production user. Its [suite](https://github.com/datenwissenschaften/retro-speedlab-suite) vendors the skill in `.agents/skills/kanso/`, so every agent that changes it, including the automated maintainer that opens and merges its pull requests, works test-first under Kanso. kanso-runner is that maintainer's plan loop, taken out of the suite.
+
 ## Installation
 
 ### Claude Code plugin
