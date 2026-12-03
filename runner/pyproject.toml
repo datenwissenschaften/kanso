@@ -1,11 +1,11 @@
 [project]
 name = "kanso-runner"
-version = "0.1.0"
+version = "0.1.1"
 description = "Let a coding agent work your Kanso implementation plans step by step, one pull request per step"
 readme = "README.md"
 license = "MIT"
 authors = [
-    { name = "datenwissenschaften", email = "martin.franke@datenwissenschaften.com" },
+    { name = "Dr. Franke Datenwissenschaften OÜ" },
 ]
 requires-python = ">=3.12,<4.0"
 dependencies = []
