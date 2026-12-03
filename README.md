@@ -148,4 +148,4 @@ The [agentic benchmark](benchmark/protocol.json) runs Claude Code on working fix
 
 Both groups fixed all 15 defects. Kanso demonstrated the original failure with a test in 15 of 15 runs, compared with 8 of 15 for the baseline, and cost about 1.7 times as much per run. Brackets show 95% Wilson confidence intervals. [Full report](benchmark/runs/28a2958e7244/index.html) · [Raw results](benchmark/runs/28a2958e7244/results.json).
 
-[Contribute](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [MIT license](LICENSE)
+[Contribute](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md) · [MIT license](LICENSE)
