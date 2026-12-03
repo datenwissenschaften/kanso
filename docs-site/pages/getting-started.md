@@ -83,7 +83,7 @@ pip install kanso-runner       # or install it, for the CLI and the Python API
 
 ## Write a plan
 
-The runner reads every `docs/<name>-implementation-plan.md` at a git ref. A minimal plan for RetroSpeedLab's music test:
+The runner reads every `docs/<name>-implementation-plan.md` at a git ref. A minimal plan for RetroSpeedLab's music test, saved as `docs/music-ab-implementation-plan.md`:
 
 ```markdown
 # Music A/B test: implementation plan
@@ -104,6 +104,6 @@ $ uvx kanso-runner next --repository . --ref main
 {"plan": "music-ab", "path": "docs/music-ab-implementation-plan.md", "step": "1. **Second take:** Pip Express has one music take. Next action: ...", "prompt": "Work on the implementation plan docs/music-ab-implementation-plan.md with the Kanso skill, one step per session. ..."}
 ```
 
-Give the `prompt` to your agent in a fresh session. It implements step 1, removes it from the plan in the same commit and opens a pull request. Once that pull request is merged, `next` returns step 2. When no step is open, the command prints nothing and exits with code 3.
+Give the `prompt` to your agent in a fresh session. It implements step 1 and removes it from the plan in the same commit; that commit becomes one pull request. Once that pull request is merged, `next` returns step 2. When no step is open, the command prints nothing and exits with code 3.
 
 [kanso-runner](runner.md) explains how the runner picks, and the [Reference](reference.md) lists every option and field.
