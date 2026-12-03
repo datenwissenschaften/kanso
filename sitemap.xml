@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+      <url>
+        <loc>https://docs.datenwissenschaften.com/kanso/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datenwissenschaften.com/kanso/getting-started/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datenwissenschaften.com/kanso/reference/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datenwissenschaften.com/kanso/retrospeedlab/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datenwissenschaften.com/kanso/runner/</loc>
+      </url>
+      <url>
+        <loc>https://docs.datenwissenschaften.com/kanso/skill/</loc>
+      </url>
+</urlset>
