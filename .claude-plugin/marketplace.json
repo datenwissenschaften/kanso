@@ -2,7 +2,7 @@
   "name": "kanso",
   "description": "A marketplace for the Kanso skill.",
   "owner": {
-    "name": "datenwissenschaften"
+    "name": "Dr. Franke Datenwissenschaften OÜ"
   },
   "plugins": [
     {

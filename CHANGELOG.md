@@ -17,6 +17,8 @@ All notable changes to the Kanso skill are documented here. The format follows [
 ### Changed
 
 - Agent evaluation reports scores separately from run failures.
+- The license, the plugin manifests and the documentation name Dr. Franke Datenwissenschaften OÜ as the copyright holder and author.
+- The RetroSpeedLab case study says the owner steers the plans from repo-steward's web console.
 
 ## [1.2.0] - 2026-11-27
 
