@@ -1,20 +1,54 @@
 # Changelog
 
-## 1.2.0
+All notable changes to the Kanso skill are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the skill uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html). kanso-runner has its own [changelog](runner/CHANGELOG.md).
 
-- Add an agentic benchmark that grades baseline and Kanso changes on working fixtures with hidden acceptance and adversarial tests and a RED proof.
-- Add bug-fix, tenant isolation and revenue fixtures, a pre-registered protocol and a static report.
-- Stop publishing to npm. Releases ship the verified ZIP on GitHub.
+## [Unreleased]
 
-## 1.1.0
+### Added
 
-- Package the canonical skill for Codex and Claude Code plugin marketplaces and Skills CLI.
-- Add runnable Claude Code scenarios for paired evaluation with and without the plugin.
-- Make affected callers, existing safeguards, and reuse choices explicit in the core workflow.
-- Rename the skill and plugin to Kanso and add an opinionated data science, analytics, and AI playbook.
+- Companion guidance for small changes, interface design, debugging, property-based testing, and evidence-based reporting.
+- Require new functionality behind an API, deployable APIs as containerized microservices, and a Makefile for the project checks.
+- Require versioned prereleases on every push to the default branch, and build them for Kanso itself.
+- Documentation-review and verification-report evaluation cases.
+- The registered agentic benchmark run: Kanso proved 15 of 15 fixes against 8 of 15 for the baseline.
+- A security policy with supported versions.
 
-## 1.0.0
+### Changed
 
-- Establish the initial public MIT-licensed Agent Skill.
-- Consolidate engineering guidance into a portable entry point, five references, and five language profiles.
-- Add structural quality gates, behavioral scenarios, and symlink installation instructions.
+- Agent evaluation reports scores separately from run failures.
+
+## [1.2.0] - 2026-11-27
+
+### Added
+
+- An agentic benchmark that grades baseline and Kanso changes on working fixtures with hidden acceptance and adversarial tests and a RED proof.
+- Bug-fix, tenant isolation and revenue fixtures, a pre-registered protocol and a static report.
+
+### Removed
+
+- npm publishing. Releases ship the verified ZIP on GitHub.
+
+## [1.1.0] - 2026-11-27
+
+### Added
+
+- Packages of the canonical skill for the Codex and Claude Code plugin marketplaces and the Skills CLI.
+- Runnable Claude Code scenarios for paired evaluation with and without the plugin.
+- An opinionated data science, analytics, and AI playbook.
+
+### Changed
+
+- The core workflow makes affected callers, existing safeguards, and reuse choices explicit.
+- The skill and plugin are renamed to Kanso.
+
+## [1.0.0] - 2026-11-27
+
+### Added
+
+- The initial public MIT-licensed Agent Skill: a portable entry point, five references, and five language profiles.
+- Structural quality gates, behavioral scenarios, and symlink installation instructions.
+
+[Unreleased]: https://github.com/datenwissenschaften/kanso/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/datenwissenschaften/kanso/compare/v1.1.0...v1.2.0
+[1.1.0]: https://github.com/datenwissenschaften/kanso/compare/v1.0.0...v1.1.0
+[1.0.0]: https://github.com/datenwissenschaften/kanso/releases/tag/v1.0.0
