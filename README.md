@@ -1,7 +1,5 @@
 # Kanso (簡素)
 
-<img src="assets/kanso-logo.png" width="88" height="88" alt="Kanso logo">
-
 ![A robot rakes a zen garden into clean lines while stepping stones cross the pond, one step at a time, to a lantern with a ticked checklist](assets/banner.webp)
 
 **Minimal Code. Maximum Assurance.**
