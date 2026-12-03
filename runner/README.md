@@ -10,7 +10,7 @@ Kanso asks agents to write a plan before risky work: `docs/<task>-implementation
 
 ## Used in production by RetroSpeedLab
 
-[RetroSpeedLab](https://www.retrospeedlab.com) is a game studio run by AI agents ([suite](https://github.com/datenwissenschaften/retro-speedlab-suite)). Its maintainer agent works the suite's [implementation plans](https://github.com/datenwissenschaften/retro-speedlab-suite/tree/main/docs) with `kanso-runner`, one step per session, and the owner steers it from Discord with `work on suite`, `pause plans` and `resume plans`.
+[RetroSpeedLab](https://www.retrospeedlab.com) is a game studio run by AI agents ([suite](https://github.com/datenwissenschaften/retro-speedlab-suite)). Its maintainer agent works the suite's [implementation plans](https://github.com/datenwissenschaften/retro-speedlab-suite/tree/main/docs) with `kanso-runner`, one step per session. That maintainer is [repo-steward](https://github.com/datenwissenschaften/repo-steward) 0.2.0, and the owner steers it from the steward's web console: `work on suite`, `pause plans` and `resume plans`, sent like a request, or the console's _Pause plans_ and _Resume plans_ buttons. kanso-runner itself has no commands: the steward passes the plan named first, the plan in work and the stopped plans as `Progress`, and asks for no step while paused.
 
 ```markdown
 ## Open work, in order
@@ -53,4 +53,4 @@ if found is not None:
 cd runner && uv sync && uv run ruff check && uv run mypy && uv run pytest
 ```
 
-MIT © datenwissenschaften. Part of [Kanso](https://github.com/datenwissenschaften/kanso).
+MIT © Dr. Franke Datenwissenschaften OÜ. Part of [Kanso](https://github.com/datenwissenschaften/kanso).

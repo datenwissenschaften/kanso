@@ -22,7 +22,7 @@ RetroSpeedLab's maintainer agent, [repo-steward](https://github.com/datenwissens
 3. The pull request merges when CI is green, and the next step follows.
 4. A plan whose step fails twice pauses until the owner restarts it.
 
-The owner steers with three commands: `work on suite` puts the suite plan first, `pause plans` holds all plan work and `resume plans` lets it go on. Steps that only the owner can do, such as deleting archived repositories or checking something on the servers, stay tagged `(owner)` and wait.
+The owner steers from the steward's web console with three commands, sent like a request: `work on suite` puts the suite plan first, `pause plans` holds all plan work and `resume plans` lets it go on. The console's _Pause plans_ and _Resume plans_ buttons do the same. Steps that only the owner can do, such as deleting archived repositories or checking something on the servers, stay tagged `(owner)` and wait.
 
 kanso-runner is that maintainer's plan loop, taken out of the suite so other projects can use it.
 

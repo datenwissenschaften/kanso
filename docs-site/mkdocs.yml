@@ -3,7 +3,7 @@ site_url: https://docs.datenwissenschaften.com/kanso/
 site_description: "Minimal Code. Maximum Assurance. An engineering skill for coding agents, and kanso-runner to work its plans one pull request per step."
 repo_url: https://github.com/datenwissenschaften/kanso
 repo_name: datenwissenschaften/kanso
-copyright: Released under the MIT licence. © 2026 datenwissenschaften
+copyright: Released under the MIT licence. © 2026 Dr. Franke Datenwissenschaften OÜ
 docs_dir: pages
 site_dir: site
 strict: true

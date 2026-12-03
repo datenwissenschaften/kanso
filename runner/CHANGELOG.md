@@ -4,6 +4,11 @@ All notable changes to kanso-runner are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Changed
+
+- The README says how RetroSpeedLab's owner steers the plans with repo-steward 0.2.0: from the steward's web console, no longer from Discord.
+- The README names Dr. Franke Datenwissenschaften OÜ as the copyright holder.
+
 ## [0.1.1] - 2026-12-03
 
 ### Changed
