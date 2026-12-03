@@ -1,0 +1,64 @@
+name: Runner
+
+on:
+  push:
+    branches: [main]
+    tags: ["runner-v*"]
+    paths: ["runner/**", ".github/workflows/runner.yml"]
+  pull_request:
+    paths: ["runner/**", ".github/workflows/runner.yml"]
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: runner
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: "0.13.0"
+          enable-cache: false
+      - run: uv sync --locked
+      - run: uv run --locked ruff check
+      - run: uv run --locked ruff format --check
+      - run: uv run --locked mypy
+      - run: uv run --locked pytest --cov
+      - name: The tag names the project version
+        if: startsWith(github.ref, 'refs/tags/runner-v')
+        env:
+          TAG: ${{ github.ref_name }}
+        run: test "${TAG}" = "runner-v$(uv version --short)"
+      - run: uv build
+        if: startsWith(github.ref, 'refs/tags/runner-v')
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: startsWith(github.ref, 'refs/tags/runner-v')
+        with:
+          name: runner-distribution
+          path: runner/dist/
+          if-no-files-found: error
+
+  publish:
+    if: startsWith(github.ref, 'refs/tags/runner-v')
+    needs: checks
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    environment:
+      name: pypi
+      url: https://pypi.org/project/kanso-runner/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        with:
+          name: runner-distribution
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3
