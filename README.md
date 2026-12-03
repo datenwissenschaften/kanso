@@ -1,5 +1,7 @@
 # Kanso (簡素)
 
+[![Docs](https://github.com/datenwissenschaften/kanso/actions/workflows/docs.yml/badge.svg)](https://docs.datenwissenschaften.com/kanso/)
+
 ![A robot rakes a zen garden into clean lines while stepping stones cross the pond, one step at a time, to a lantern with a ticked checklist](assets/banner.webp)
 
 **Minimal Code. Maximum Assurance.**
@@ -11,6 +13,8 @@ Kanso gives coding agents a clear engineering brief for software, analytics, dat
 The [shared skill](skills/kanso/SKILL.md#companion-guidance) gives every supported agent guidance on keeping changes small, designing interfaces, debugging failures, testing invariants, and reporting what was verified.
 
 **5 language profiles · 6 documented agents · 16 evaluation scenarios**
+
+The [documentation](https://docs.datenwissenschaften.com/kanso/) covers installation in each agent, the skill's workflow, references and profiles, and kanso-runner with its full reference.
 
 [Install](#installation) · [Read the skill](skills/kanso/SKILL.md) · [Data and AI playbook](skills/kanso/references/data-and-ai.md)
 

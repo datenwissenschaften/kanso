@@ -12,6 +12,7 @@ All notable changes to the Kanso skill are documented here. The format follows [
 - Documentation-review and verification-report evaluation cases.
 - The registered agentic benchmark run: Kanso proved 15 of 15 fixes against 8 of 15 for the baseline.
 - A security policy with supported versions.
+- A documentation site at docs.datenwissenschaften.com/kanso: getting started, the skill, kanso-runner, a reference and the RetroSpeedLab case study.
 
 ### Changed
 
