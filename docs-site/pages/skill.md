@@ -22,7 +22,7 @@ Before risky work, Kanso asks for a plan at `docs/<task>-implementation-plan.md`
 
 ## Companion guidance
 
-`SKILL.md` folds the core of seven well-known skills into its own guidance, so it applies even when only Kanso is installed, and defers to them when they are:
+`SKILL.md` folds the core of eight well-known skills into its own guidance, so it applies even when only Kanso is installed, and defers to them when they are:
 
 | Companion                                                                                                                                       | For                                                                         |
 | ----------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
@@ -33,6 +33,7 @@ Before risky work, Kanso asks for a plan at `docs/<task>-implementation-plan.md`
 | [Codebase Design](https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md)                                   | A small interface in front of cohesive behavior                             |
 | [Systematic Debugging](https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md)                                      | Reproduce, trace, test one hypothesis, add the regression test              |
 | [Property-Based Testing](https://github.com/trailofbits/skills/blob/main/plugins/property-based-testing/skills/property-based-testing/SKILL.md) | Rules that must hold across many inputs, such as a serialization round trip |
+| [nanolize](https://github.com/NVlabs/nanolize)                                                                                                  | A smaller rewrite that passes the checks frozen from the original           |
 
 ## References
 

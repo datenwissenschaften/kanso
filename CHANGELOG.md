@@ -4,9 +4,12 @@ All notable changes to the Kanso skill are documented here. The format follows [
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-08
+
 ### Added
 
 - Companion guidance for small changes, interface design, debugging, property-based testing, and evidence-based reporting.
+- nanolize as companion guidance for rewriting code that has outgrown its behavior into a smaller version that passes the same checks.
 - Require new functionality behind an API, deployable APIs as containerized microservices, and a Makefile for the project checks.
 - Require versioned prereleases on every push to the default branch, and build them for Kanso itself.
 - Documentation-review and verification-report evaluation cases.
@@ -51,7 +54,8 @@ All notable changes to the Kanso skill are documented here. The format follows [
 - The initial public MIT-licensed Agent Skill: a portable entry point, five references, and five language profiles.
 - Structural quality gates, behavioral scenarios, and symlink installation instructions.
 
-[Unreleased]: https://github.com/datenwissenschaften/kanso/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/datenwissenschaften/kanso/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/datenwissenschaften/kanso/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/datenwissenschaften/kanso/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/datenwissenschaften/kanso/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/datenwissenschaften/kanso/releases/tag/v1.0.0
