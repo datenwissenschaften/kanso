@@ -22,18 +22,19 @@ Before risky work, Kanso asks for a plan at `docs/<task>-implementation-plan.md`
 
 ## Companion guidance
 
-`SKILL.md` folds the core of eight well-known skills into its own guidance, so it applies even when only Kanso is installed, and defers to them when they are:
+`SKILL.md` folds the core of nine well-known skills into its own guidance, so it applies even when only Kanso is installed, and defers to them when they are:
 
-| Companion                                                                                                                                       | For                                                                         |
-| ----------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| [Ponytail](https://github.com/DietrichGebert/ponytail)                                                                                          | The smallest complete change                                                |
-| [i-have-adhd](https://github.com/ayghri/i-have-adhd)                                                                                            | Outcome, decision or action first; numbered steps                           |
-| [Unslop](https://github.com/theclaymethod/unslop)                                                                                               | Prose that keeps the facts and the author's voice                           |
-| [Impostor Syndrome](https://github.com/flyrev/impostor-syndrome-ai-skill)                                                                       | Completion claims checked against evidence                                  |
-| [Codebase Design](https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md)                                   | A small interface in front of cohesive behavior                             |
-| [Systematic Debugging](https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md)                                      | Reproduce, trace, test one hypothesis, add the regression test              |
-| [Property-Based Testing](https://github.com/trailofbits/skills/blob/main/plugins/property-based-testing/skills/property-based-testing/SKILL.md) | Rules that must hold across many inputs, such as a serialization round trip |
-| [nanolize](https://github.com/NVlabs/nanolize)                                                                                                  | A smaller rewrite that passes the checks frozen from the original           |
+| Companion                                                                                                                                       | For                                                                                                |
+| ----------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| [Ponytail](https://github.com/DietrichGebert/ponytail)                                                                                          | The smallest complete change                                                                       |
+| [i-have-adhd](https://github.com/ayghri/i-have-adhd)                                                                                            | Outcome, decision or action first; numbered steps                                                  |
+| [Unslop](https://github.com/theclaymethod/unslop)                                                                                               | Prose that keeps the facts and the author's voice                                                  |
+| [Impostor Syndrome](https://github.com/flyrev/impostor-syndrome-ai-skill)                                                                       | Completion claims checked against evidence                                                         |
+| [Codebase Design](https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md)                                   | A small interface in front of cohesive behavior                                                    |
+| [Systematic Debugging](https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md)                                      | Reproduce, trace, test one hypothesis, add the regression test                                     |
+| [Property-Based Testing](https://github.com/trailofbits/skills/blob/main/plugins/property-based-testing/skills/property-based-testing/SKILL.md) | Rules that must hold across many inputs, such as a serialization round trip                        |
+| [100x](https://github.com/DeadInternetStudios/100x-engineer-skill)                                                                              | Every reachable state of a stateful block checked, each check proven able to fail, a second review |
+| [nanolize](https://github.com/NVlabs/nanolize)                                                                                                  | A smaller rewrite that passes the checks frozen from the original                                  |
 
 ## References
 
