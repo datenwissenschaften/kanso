@@ -1,0 +1,1052 @@
+
+
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Minimal Code. Maximum Assurance. An engineering skill for coding agents, and kanso-runner to work its plans one pull request per step.">
+      
+      
+      
+        <link rel="canonical" href="https://docs.datenwissenschaften.com/kanso/skill/">
+      
+      
+      
+      
+        <link rel="prev" href="../getting-started/">
+      
+      
+        <link rel="next" href="../runner/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="zensical-0.1.5">
+    
+    
+      
+        <title>The skill - kanso</title>
+      
+    
+    
+      
+        
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.5cb9f1ba.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
+    <div data-md-component="skip">
+      <a href="#__skip" class="md-skip">
+        Skip to content
+      </a>
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="./.." title="kanso" class="md-header__button md-logo" aria-label="kanso" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            kanso
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              The skill
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Search</span>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Search">
+  <button type="button" class="md-search__button">
+    Search
+  </button>
+</div>
+      
+    
+    <div class="md-header__source">
+      
+        <a href="https://github.com/datenwissenschaften/kanso" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    datenwissenschaften/kanso
+  </div>
+</a>
+      
+    </div>
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="./.." title="kanso" class="md-nav__button md-logo" aria-label="kanso" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-book-open" viewBox="0 0 24 24"><path d="M12 5v16M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/></svg>
+
+    </a>
+    kanso
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/datenwissenschaften/kanso" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    datenwissenschaften/kanso
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="./.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Home
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Getting started
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The skill
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="././" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  The skill
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The workflow
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#implementation-plans" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Implementation plans
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#companion-guidance" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Companion guidance
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        References
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#language-profiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Language profiles
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-prompt-hook" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The prompt hook
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#evidence" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Evidence
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../runner/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  kanso-runner
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Reference
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../retrospeedlab/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  In production at RetroSpeedLab
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/datenwissenschaften/kanso/blob/main/CHANGELOG.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Changelog
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/datenwissenschaften/kanso/blob/main/runner/CHANGELOG.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  kanso-runner changelog
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/datenwissenschaften/kanso/blob/main/SECURITY.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Security
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/datenwissenschaften/kanso/blob/main/CONTRIBUTING.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Contributing
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
+                  <div class="md-sidebar__inner">
+                    
+
+
+<nav class="md-nav md-nav--secondary" aria-label="On this page">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      On this page
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The workflow
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#implementation-plans" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Implementation plans
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#companion-guidance" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Companion guidance
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#references" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        References
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#language-profiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Language profiles
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-prompt-hook" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        The prompt hook
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#evidence" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Evidence
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
+                
+                  
+
+  
+  
+
+
+<h1 id="the-skill">The skill<a class="headerlink" href="#the-skill" title="Permanent link">&para;</a></h1>
+<p>Kanso is one <a href="https://agentskills.io">Agent Skill</a>: a short <a href="https://github.com/datenwissenschaften/kanso/blob/main/skills/kanso/SKILL.md"><code>SKILL.md</code></a> that every agent reads, six references it reads when a task touches their topic, and five language profiles it reads for the ecosystems a change affects. Its goal is to minimize the code you own and its maintenance cost while keeping correctness, security, safety, readability and testability.</p>
+<h2 id="the-workflow">The workflow<a class="headerlink" href="#the-workflow" title="Permanent link">&para;</a></h2>
+<p>Every task runs through five steps. The examples show what each asks of an agent fixing a bug in RetroSpeedLab's leaderboard.</p>
+<table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What the agent does</th>
+<th>At RetroSpeedLab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Discover</strong></td>
+<td>Reads the repository's instructions, traces the behavior through callers, tests, fixtures and configuration, detects the language and tools, and runs a baseline. For cross-module, risky or multi-step work, writes the plan under <code>docs/</code> first.</td>
+<td>Reads <code>AGENTS.md</code>, finds where runs are stored and which pages read them, runs the checks once.</td>
+</tr>
+<tr>
+<td><strong>2. Specify and test</strong></td>
+<td>Writes the changed behavior and its failure cases as Gherkin scenarios and sees them fail (RED) for the right reason before changing code. A fix starts by reproducing the defect.</td>
+<td>A scenario: given a movie submitted twice, when the leaderboard is read, then the run appears once. It fails first.</td>
+</tr>
+<tr>
+<td><strong>3. Reuse and design</strong></td>
+<td>Checks whether the change needs new code at all, reuses project code, platform features and adopted libraries first, and picks one open-source tool per new responsibility whose required features work without a freemium tier. Exposes new functionality through an API, never a one-off CLI script.</td>
+<td>A unique key where runs are stored instead of filtering duplicates in every reader.</td>
+</tr>
+<tr>
+<td><strong>4. Integrate</strong></td>
+<td>Works in small increments with versioned checks, a Makefile that runs them, Conventional Commits, and a uniquely versioned prerelease on every push to the default branch.</td>
+<td><code>fix(leaderboard): a movie submitted twice counts once</code>.</td>
+</tr>
+<tr>
+<td><strong>5. Verify and report</strong></td>
+<td>Reviews the diff, runs the formatting, analysis, test, security and build checks, removes finished steps from the plan, and reports the outcome first, tied to the commands it ran and the gaps it could not close.</td>
+<td>"Fixed; the new scenario and the full suite pass; the old duplicates in the database are not cleaned up yet."</td>
+</tr>
+</tbody>
+</table>
+<p>The agent asks before proceeding when an unresolved assumption could cause harm or substantial rework, and obtains authorization before irreversible or externally consequential actions, commits and deployments included.</p>
+<h2 id="implementation-plans">Implementation plans<a class="headerlink" href="#implementation-plans" title="Permanent link">&para;</a></h2>
+<p>Before risky work, Kanso asks for a plan at <code>docs/&lt;task&gt;-implementation-plan.md</code>, or an existing task document under <code>docs/</code>. It records the assumptions that affect scope, behavior, data or risk, and every open item keeps its next action. Finished items leave the plan as soon as they are verified, and the plan is deleted when nothing is open, with any decision that still matters moved into the project's documentation. This makes the plan the single list of open work, which is what <a href="../runner/">kanso-runner</a> reads.</p>
+<h2 id="companion-guidance">Companion guidance<a class="headerlink" href="#companion-guidance" title="Permanent link">&para;</a></h2>
+<p><code>SKILL.md</code> folds the core of nine well-known skills into its own guidance, so it applies even when only Kanso is installed, and defers to them when they are:</p>
+<table>
+<thead>
+<tr>
+<th>Companion</th>
+<th>For</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/DietrichGebert/ponytail">Ponytail</a></td>
+<td>The smallest complete change</td>
+</tr>
+<tr>
+<td><a href="https://github.com/ayghri/i-have-adhd">i-have-adhd</a></td>
+<td>Outcome, decision or action first; numbered steps</td>
+</tr>
+<tr>
+<td><a href="https://github.com/theclaymethod/unslop">Unslop</a></td>
+<td>Prose that keeps the facts and the author's voice</td>
+</tr>
+<tr>
+<td><a href="https://github.com/flyrev/impostor-syndrome-ai-skill">Impostor Syndrome</a></td>
+<td>Completion claims checked against evidence</td>
+</tr>
+<tr>
+<td><a href="https://github.com/mattpocock/skills/blob/main/skills/engineering/codebase-design/SKILL.md">Codebase Design</a></td>
+<td>A small interface in front of cohesive behavior</td>
+</tr>
+<tr>
+<td><a href="https://github.com/obra/superpowers/blob/main/skills/systematic-debugging/SKILL.md">Systematic Debugging</a></td>
+<td>Reproduce, trace, test one hypothesis, add the regression test</td>
+</tr>
+<tr>
+<td><a href="https://github.com/trailofbits/skills/blob/main/plugins/property-based-testing/skills/property-based-testing/SKILL.md">Property-Based Testing</a></td>
+<td>Rules that must hold across many inputs, such as a serialization round trip</td>
+</tr>
+<tr>
+<td><a href="https://github.com/DeadInternetStudios/100x-engineer-skill">100x</a></td>
+<td>Every reachable state of a stateful block checked, each check proven able to fail, a second review</td>
+</tr>
+<tr>
+<td><a href="https://github.com/NVlabs/nanolize">nanolize</a></td>
+<td>A smaller rewrite that passes the checks frozen from the original</td>
+</tr>
+</tbody>
+</table>
+<h2 id="references">References<a class="headerlink" href="#references" title="Permanent link">&para;</a></h2>
+<p>The agent reads a reference when the task touches its topic.</p>
+<table>
+<thead>
+<tr>
+<th>Reference</th>
+<th>Read for</th>
+<th>Highlights</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/datenwissenschaften/kanso/blob/main/skills/kanso/references/testing.md">Testing</a></td>
+<td>Behavior changes, regressions, characterization</td>
+<td>Gherkin acceptance scenarios in <code>.feature</code> files; RED, GREEN, REFACTOR; a broken harness is no RED evidence</td>
+</tr>
+<tr>
+<td><a href="https://github.com/datenwissenschaften/kanso/blob/main/skills/kanso/references/architecture.md">Architecture</a></td>
+<td>Contracts, structure, composition, compatibility</td>
+<td>Organize by feature; handwritten classes at most 100 lines; configuration validated once at startup; no silent fallbacks or hidden global state</td>
+</tr>
+<tr>
+<td><a href="https://github.com/datenwissenschaften/kanso/blob/main/skills/kanso/references/dependencies.md">Dependencies</a></td>
+<td>Build versus reuse, dependency changes</td>
+<td>Adopted library first; check maintenance, licence and footprint; pin and lock; no freemium tools</td>
+</tr>
+<tr>
+<td><a href="https://github.com/datenwissenschaften/kanso/blob/main/skills/kanso/references/security-and-design.md">Security and design</a></td>
+<td>Trust boundaries, safety, operational risk</td>
+<td>A control per risk, from validated input and least privilege to atomic writes, timeouts and authorization for irreversible effects</td>
+</tr>
+<tr>
+<td><a href="https://github.com/datenwissenschaften/kanso/blob/main/skills/kanso/references/automation.md">Automation</a></td>
+<td>Quality gates and tool configuration</td>
+<td>One configuration per concern; pinned tools and CI actions; never weaken a gate to pass</td>
+</tr>
+<tr>
+<td><a href="https://github.com/datenwissenschaften/kanso/blob/main/skills/kanso/references/data-and-ai.md">Data science, analytics, and AI</a></td>
+<td>Any change that touches data, metrics, models, prompts, retrieval or decisions supported by AI</td>
+<td>Start from the decision and a simple baseline; define grain, keys and time zones; freeze the evaluation before tuning; typed, validated model output</td>
+</tr>
+</tbody>
+</table>
+<h2 id="language-profiles">Language profiles<a class="headerlink" href="#language-profiles" title="Permanent link">&para;</a></h2>
+<p>The agent reads a profile only for the ecosystems a change affects. Each has the same four sections: how to detect the setup, conventions, tool candidates and library candidates. Tools the repository already uses win over the candidates.</p>
+<table>
+<thead>
+<tr>
+<th>Profile</th>
+<th>Tool candidates for new projects (excerpt)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/datenwissenschaften/kanso/blob/main/skills/kanso/profiles/python.md">Python</a></td>
+<td>uv, Ruff, Pyright, pytest with pytest-bdd, Hypothesis</td>
+</tr>
+<tr>
+<td><a href="https://github.com/datenwissenschaften/kanso/blob/main/skills/kanso/profiles/typescript.md">TypeScript and JavaScript</a></td>
+<td>Biome or Prettier, Biome or ESLint, tsc, Vitest, fast-check, Playwright, Knip</td>
+</tr>
+<tr>
+<td><a href="https://github.com/datenwissenschaften/kanso/blob/main/skills/kanso/profiles/rust.md">Rust</a></td>
+<td>rustfmt, Clippy, cargo test, proptest, cargo-audit or cargo-deny</td>
+</tr>
+<tr>
+<td><a href="https://github.com/datenwissenschaften/kanso/blob/main/skills/kanso/profiles/go.md">Go</a></td>
+<td>gofmt, go vet, Staticcheck, go test with fuzzing and the race detector, govulncheck</td>
+</tr>
+<tr>
+<td><a href="https://github.com/datenwissenschaften/kanso/blob/main/skills/kanso/profiles/java.md">Java</a></td>
+<td>the Maven or Gradle wrapper, Spotless, Checkstyle or SpotBugs, JUnit, jqwik, ArchUnit</td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-prompt-hook">The prompt hook<a class="headerlink" href="#the-prompt-hook" title="Permanent link">&para;</a></h2>
+<p>Skills are loaded when the agent decides they fit, and small models often skip them. The Claude Code and Codex plugins therefore add two hooks (<a href="https://github.com/datenwissenschaften/kanso/blob/main/hooks/hooks.json"><code>hooks/hooks.json</code></a>). A <code>SessionStart</code> hook prints <code>SKILL.md</code> into the session, so the guidance is in context from the first prompt. A <code>UserPromptSubmit</code> hook echoes one line into every prompt:</p>
+<div class="highlight"><pre><span></span><code>Use the kanso skill for this prompt. Apply the guidance relevant to the task and respect repository contracts.
+</code></pre></div>
+<p>Both run with a five-second timeout; the session hook reads only the plugin's own <code>SKILL.md</code>. Without a plugin, the <a href="../getting-started/#apply-it-on-every-prompt">activation block</a> in the agent's instruction file does the same job.</p>
+<h2 id="evidence">Evidence<a class="headerlink" href="#evidence" title="Permanent link">&para;</a></h2>
+<p>The <a href="https://github.com/datenwissenschaften/kanso/blob/main/benchmark/protocol.json">agentic benchmark</a> runs Claude Code on working fixtures with and without Kanso and grades every change with hidden acceptance and adversarial tests. A fix counts as proven only when the agent's own test fails on the original defect. In the registered run (3 scenarios, 2 arms, 5 runs each, Claude Code with <code>claude-sonnet-5-5</code>), both arms fixed all 15 defects; Kanso proved 15 of 15 fixes with a failing test against 8 of 15 for the baseline, at about 1.7 times the cost per run. The <a href="https://github.com/datenwissenschaften/kanso/blob/main/benchmark/runs/28a2958e7244/index.html">full report</a> has every diff and transcript.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../getting-started/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Getting started">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7M19 12H5"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Getting started
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../runner/" class="md-footer__link md-footer__link--next" aria-label="Next: kanso-runner">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                kanso-runner
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Released under the MIT licence. © 2026 Dr. Franke Datenwissenschaften OÜ
+    </div>
+  
+  
+    Made with
+    <a href="https://zensical.org/" target="_blank" rel="noopener">
+      Zensical
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://www.datenwissenschaften.com" target="_blank" rel="noopener" title="Dr. Franke Datenwissenschaften OÜ" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc.--><path fill="currentColor" d="M351.9 280H161c2.9 64.5 17.2 123.9 37.5 167.4 11.4 24.5 23.7 41.8 35.1 52.4 11.2 10.5 18.9 12.2 22.9 12.2s11.7-1.7 22.9-12.2c11.4-10.6 23.7-28 35.1-52.4 20.3-43.5 34.6-102.9 37.5-167.4zm-191-48h190.9c-2.8-64.5-17.1-123.9-37.4-167.4-11.4-24.4-23.7-41.8-35.1-52.4C268.1 1.7 260.4 0 256.4 0s-11.7 1.7-22.9 12.2c-11.4 10.6-23.7 28-35.1 52.4-20.3 43.5-34.6 102.9-37.5 167.4m-48 0c3.5-85.6 25.6-165.1 57.9-217.3C78.7 47.3 10.9 131.2 1.5 232zM1.5 280c9.4 100.8 77.2 184.7 169.3 217.3-32.3-52.2-54.4-131.7-57.9-217.3zm398.4 0c-3.5 85.6-25.6 165.1-57.9 217.3 92.1-32.7 159.9-116.5 169.3-217.3zm111.4-48C501.9 131.2 434.1 47.3 342 14.7c32.3 52.2 54.4 131.7 57.9 217.3z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.footer","content.code.copy","search.highlight"],"redirect":null,"search":"../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"Copied to clipboard","clipboard.copy":"Copy to clipboard","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 more on this page","search.result.more.other":"# more on this page","search.result.none":"No matching documents","search.result.one":"1 matching document","search.result.other":"# matching documents","search.result.placeholder":"Type to start searching","search.result.term.missing":"Missing","select.version":"Select version"},"version":null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.ef37db6d.min.js"></script>
+      
+      
+    
+  </body>
+</html>
