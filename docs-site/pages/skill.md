@@ -63,13 +63,13 @@ The agent reads a profile only for the ecosystems a change affects. Each has the
 
 ## The prompt hook
 
-Skills are loaded when the agent decides they fit. The Claude Code and Codex plugins add a `UserPromptSubmit` hook ([`hooks/hooks.json`](https://github.com/datenwissenschaften/kanso/blob/main/hooks/hooks.json)) that echoes one line into every prompt:
+Skills are loaded when the agent decides they fit, and small models often skip them. The Claude Code and Codex plugins therefore add two hooks ([`hooks/hooks.json`](https://github.com/datenwissenschaften/kanso/blob/main/hooks/hooks.json)). A `SessionStart` hook prints `SKILL.md` into the session, so the guidance is in context from the first prompt. A `UserPromptSubmit` hook echoes one line into every prompt:
 
 ```text
 Use the kanso skill for this prompt. Apply the guidance relevant to the task and respect repository contracts.
 ```
 
-It runs a plain `echo` with a five-second timeout and reads nothing. Without a plugin, the [activation block](getting-started.md#apply-it-on-every-prompt) in the agent's instruction file does the same job.
+Both run with a five-second timeout; the session hook reads only the plugin's own `SKILL.md`. Without a plugin, the [activation block](getting-started.md#apply-it-on-every-prompt) in the agent's instruction file does the same job.
 
 ## Evidence
 

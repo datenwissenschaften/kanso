@@ -88,7 +88,7 @@ def request(name: str, step: str) -> str: ...
 | `skills/kanso/SKILL.md`                                                    | The workflow, companion guidance and links to every reference and profile                 |
 | `skills/kanso/references/*.md`                                             | Testing, architecture, dependencies, security and design, automation, data science and AI |
 | `skills/kanso/profiles/*.md`                                               | Python, TypeScript and JavaScript, Rust, Go, Java                                         |
-| `hooks/hooks.json`                                                         | The `UserPromptSubmit` hook of the Claude Code and Codex plugins                          |
+| `hooks/hooks.json`                                                         | The `SessionStart` and `UserPromptSubmit` hooks of the Claude Code and Codex plugins      |
 | `.claude-plugin/`, `.codex-plugin/`, `.github/plugin/`, `.agents/plugins/` | The plugin and marketplace manifests for Claude Code, Codex and GitHub Copilot            |
 
 Each release attaches `kanso.zip`, which holds the `kanso` skill folder and the licence.

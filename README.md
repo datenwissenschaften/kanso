@@ -58,7 +58,7 @@ codex plugin marketplace add datenwissenschaften/kanso
 codex plugin add kanso@kanso
 ```
 
-Start a fresh session. The plugins include a prompt hook that asks the agent to load Kanso on every prompt. In Codex, review and trust the hook in `/hooks` to enable it.
+Start a fresh session. The plugins include hooks that load Kanso at session start and remind the agent of it on every prompt. In Codex, review and trust the hooks in `/hooks` to enable them.
 
 ### GitHub Copilot CLI plugin
 
@@ -79,7 +79,7 @@ Run the [Skills CLI](https://skills.sh/) from your project directory. Add `--glo
 npx --yes skills@1.9.1 add datenwissenschaften/kanso --skill kanso
 ```
 
-The Skills CLI installs the skill from GitHub. For a manual install, [download kanso.zip](https://github.com/datenwissenschaften/kanso/releases/download/v1.4.0/kanso.zip), extract the bundle and [add the activation instruction](#apply-it-on-every-prompt).
+The Skills CLI installs the skill from GitHub. For a manual install, [download kanso.zip](https://github.com/datenwissenschaften/kanso/releases/download/v1.4.1/kanso.zip), extract the bundle and [add the activation instruction](#apply-it-on-every-prompt).
 
 ### Global installation
 

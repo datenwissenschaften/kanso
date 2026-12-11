@@ -4,6 +4,13 @@ All notable changes to the Kanso skill are documented here. The format follows [
 
 ## [Unreleased]
 
+## [1.4.1] - 2026-12-11
+
+### Fixed
+
+- The Claude Code and Codex plugins load `SKILL.md` at session start. The prompt hook alone only asked for the skill, and small models answered without loading it, so the paired evaluation compared two baselines.
+- The benchmark records same-size rewrites in its diffs on Windows, where git treated them as unchanged.
+
 ## [1.4.0] - 2026-12-11
 
 ### Added
@@ -60,7 +67,8 @@ All notable changes to the Kanso skill are documented here. The format follows [
 - The initial public MIT-licensed Agent Skill: a portable entry point, five references, and five language profiles.
 - Structural quality gates, behavioral scenarios, and symlink installation instructions.
 
-[Unreleased]: https://github.com/datenwissenschaften/kanso/compare/v1.4.0...HEAD
+[Unreleased]: https://github.com/datenwissenschaften/kanso/compare/v1.4.1...HEAD
+[1.4.1]: https://github.com/datenwissenschaften/kanso/compare/v1.4.0...v1.4.1
 [1.4.0]: https://github.com/datenwissenschaften/kanso/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/datenwissenschaften/kanso/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/datenwissenschaften/kanso/compare/v1.1.0...v1.2.0
