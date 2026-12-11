@@ -45,6 +45,9 @@ test("the Codex plugin ships its prompt hook and artwork", () => {
   const hook = json(plugin.hooks).hooks.UserPromptSubmit[0].hooks[0];
   assert.equal(hook.type, "command");
   assert.match(hook.command, /^echo Use the kanso skill for this prompt\./);
+  const start = json(plugin.hooks).hooks.SessionStart[0].hooks[0].command;
+  const skill = start.match(/\$\{CLAUDE_PLUGIN_ROOT\}\/(\S+?)"/)[1];
+  expectFile(skill);
   expectFile(plugin.interface.composerIcon);
   expectFile(plugin.interface.logo);
 });

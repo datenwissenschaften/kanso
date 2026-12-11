@@ -154,6 +154,8 @@ export function runBenchmark({ protocol, agent, out, revision }) {
       task,
       pluginDir: protocol.arms[job.arm].pluginDir,
     });
+    // re-hash every file: a same-size rewrite within one timestamp tick looks unchanged to git
+    git(workspace, "rm", "-rq", "--cached", ".");
     git(workspace, "add", "-A");
     const diff = git(workspace, "diff", "--cached").stdout;
     const grade = result.error ? null : gradeWorkspace(scenarioDir, workspace);
