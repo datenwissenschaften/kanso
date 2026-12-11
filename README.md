@@ -10,7 +10,7 @@
 
 Kanso gives coding agents a clear engineering brief for software, analytics, data science, and AI products. Reuse what works, prove the behavior, and ship the smallest safe change.
 
-The [shared skill](skills/kanso/SKILL.md#companion-guidance) gives every supported agent guidance on keeping changes small, designing interfaces, debugging failures, testing invariants, shrinking code that has outgrown its behavior, and reporting what was verified.
+The [shared skill](skills/kanso/SKILL.md#companion-guidance) gives every supported agent guidance on keeping changes small, designing interfaces, debugging failures, testing invariants, checking every state a block can reach, shrinking code that has outgrown its behavior, and reporting what was verified.
 
 **5 language profiles · 6 documented agents · 16 evaluation scenarios**
 
@@ -79,7 +79,7 @@ Run the [Skills CLI](https://skills.sh/) from your project directory. Add `--glo
 npx --yes skills@1.9.1 add datenwissenschaften/kanso --skill kanso
 ```
 
-The Skills CLI installs the skill from GitHub. For a manual install, [download kanso.zip](https://github.com/datenwissenschaften/kanso/releases/download/v1.3.0/kanso.zip), extract the bundle and [add the activation instruction](#apply-it-on-every-prompt).
+The Skills CLI installs the skill from GitHub. For a manual install, [download kanso.zip](https://github.com/datenwissenschaften/kanso/releases/download/v1.4.0/kanso.zip), extract the bundle and [add the activation instruction](#apply-it-on-every-prompt).
 
 ### Global installation
 

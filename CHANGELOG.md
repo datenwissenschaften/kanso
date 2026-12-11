@@ -4,6 +4,12 @@ All notable changes to the Kanso skill are documented here. The format follows [
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-11
+
+### Added
+
+- 100x as companion guidance for stateful blocks: state each block's states, transitions, conditions, invariants, and liveness, check every reachable state, prove each check can fail, get a second review, and report with screenshots.
+
 ## [1.3.0] - 2026-12-08
 
 ### Added
@@ -54,7 +60,8 @@ All notable changes to the Kanso skill are documented here. The format follows [
 - The initial public MIT-licensed Agent Skill: a portable entry point, five references, and five language profiles.
 - Structural quality gates, behavioral scenarios, and symlink installation instructions.
 
-[Unreleased]: https://github.com/datenwissenschaften/kanso/compare/v1.3.0...HEAD
+[Unreleased]: https://github.com/datenwissenschaften/kanso/compare/v1.4.0...HEAD
+[1.4.0]: https://github.com/datenwissenschaften/kanso/compare/v1.3.0...v1.4.0
 [1.3.0]: https://github.com/datenwissenschaften/kanso/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/datenwissenschaften/kanso/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/datenwissenschaften/kanso/compare/v1.0.0...v1.1.0
