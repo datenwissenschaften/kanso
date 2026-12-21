@@ -4,6 +4,10 @@ All notable changes to the Kanso skill are documented here. The format follows [
 
 ## [Unreleased]
 
+### Added
+
+- A secret scan before every push or publication, through a Makefile target. A missing scanner blocks the push like a finding; CI repeats the scan but only after the push.
+
 ## [1.4.1] - 2026-12-11
 
 ### Fixed
