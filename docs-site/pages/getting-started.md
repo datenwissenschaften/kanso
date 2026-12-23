@@ -90,7 +90,7 @@ The runner reads every `docs/<name>-implementation-plan.md` at a git ref. A mini
 
 ## Steps
 
-1. **Second take:** Pip Express has one music take. Next action: add the calmer take as `music-b.ogg` and load it next to the first.
+1. **Second take:** Pip Express has one music take. Next action: add the calmer take to `TAKES` in its `audio.py`, next to the first.
 2. **Assignment:** Next action: assign each visit to a take with the experiment's hashed variant.
 3. (owner) **Licence:** confirm the licence of the calmer take before the test starts.
 ```

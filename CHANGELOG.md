@@ -4,6 +4,14 @@ All notable changes to the Kanso skill are documented here. The format follows [
 
 ## [Unreleased]
 
+### Changed
+
+- The README opens with a plain introduction for readers who don't write code.
+
+### Fixed
+
+- The getting-started plan adds the second music take to `TAKES` in the game's `audio.py`, as RetroSpeedLab's games do, not as an `.ogg` file.
+
 ## [1.5.1] - 2026-12-24
 
 ### Changed

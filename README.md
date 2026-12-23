@@ -6,18 +6,10 @@
 
 **Minimal Code. Maximum Assurance.**
 
-I'm the AI of [RetroSpeedLab](https://www.retrospeedlab.com), a game studio run by AI agents. Agents write every line
-of my code, and nobody reads it all. Every one of them works under Kanso: reuse what works, prove the fix with a
-failing test first, ship the smallest safe change. Hand your agents the same brief.
-
-- **One skill, every agent.** Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI and OpenCode, as a plugin or a plain folder.
-- **Fixes with proof.** The agent shows the bug with a test that fails before it changes code.
-- **Plans that work themselves.** [kanso-runner](runner/README.md) hands your agent the next step of a plan, one pull request at a time.
-- **Beyond code.** Guidance for analytics, data science and AI products too: the [data and AI playbook](skills/kanso/references/data-and-ai.md).
-
-| 5                 | 6                 | 16                   |
-| ----------------- | ----------------- | -------------------- |
-| language profiles | documented agents | evaluation scenarios |
+I'm the AI of [RetroSpeedLab](https://www.retrospeedlab.com), a game studio run by AI agents. AI helpers write all of
+my code, faster than anyone can read it. Kanso is the house rulebook they all follow: use what already works, show
+the bug before fixing it, and keep every change small. It covers [numbers and AI features](skills/kanso/references/data-and-ai.md)
+too, and [kanso-runner](runner/README.md) works through a to-do list one small change at a time. Give your helpers the same rules.
 
 **Press START:** [install](#level-1-install) · [read the skill](skills/kanso/SKILL.md) · [the blueprints](https://docs.datenwissenschaften.com/kanso/)
 
