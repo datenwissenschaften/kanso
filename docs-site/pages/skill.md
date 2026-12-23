@@ -1,5 +1,7 @@
 # The skill
 
+The blueprint every agent reads: five steps, from reading the code to reporting what was proven.
+
 Kanso is one [Agent Skill](https://agentskills.io): a short [`SKILL.md`](https://github.com/datenwissenschaften/kanso/blob/main/skills/kanso/SKILL.md) that every agent reads, six references it reads when a task touches their topic, and five language profiles it reads for the ecosystems a change affects. Its goal is to minimize the code you own and its maintenance cost while keeping correctness, security, safety, readability and testability.
 
 ## The workflow

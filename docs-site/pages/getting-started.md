@@ -1,8 +1,8 @@
 # Getting started
 
-Kanso has two parts you can use on their own: the **skill**, which every coding agent reads, and **kanso-runner**, a small Python CLI that hands your agent the next step of a plan.
+Four levels to a brief your agents follow and a plan that works itself. Kanso has two parts you can use on their own: the **skill**, which every coding agent reads, and **kanso-runner**, a small Python tool that hands your agent the next step of a plan.
 
-## Install the skill
+## Level 1: Install the skill
 
 ### As a plugin
 
@@ -72,7 +72,7 @@ instructions and repository contracts.
 
 Start a fresh session, try a small task without naming the skill, and ask which engineering guidance the agent applied. In Codex, use the active file under `CODEX_HOME` if it is set; a non-empty `AGENTS.override.md` takes precedence over `AGENTS.md`. Agents without skill discovery get the same block in their persistent instructions, pointing to a readable copy of `SKILL.md` and its `references/` and `profiles/`.
 
-## Install kanso-runner
+## Level 2: Install kanso-runner
 
 kanso-runner needs Python 3.12 or later and `git` on the `PATH`. It has no dependencies of its own.
 
@@ -81,7 +81,7 @@ uvx kanso-runner --help        # run it without installing
 pip install kanso-runner       # or install it, for the CLI and the Python API
 ```
 
-## Write a plan
+## Level 3: Write a plan
 
 The runner reads every `docs/<name>-implementation-plan.md` at a git ref. A minimal plan for RetroSpeedLab's music test, saved as `docs/music-ab-implementation-plan.md`:
 
@@ -97,7 +97,7 @@ The runner reads every `docs/<name>-implementation-plan.md` at a git ref. A mini
 
 Commit it to `main`. Step 3 is tagged `(owner)`, so the runner never picks it.
 
-## Run the first step
+## Level 4: Run the first step
 
 ```console
 $ uvx kanso-runner next --repository . --ref main
@@ -106,4 +106,6 @@ $ uvx kanso-runner next --repository . --ref main
 
 Give the `prompt` to your agent in a fresh session. It implements step 1 and removes it from the plan in the same commit; that commit becomes one pull request. Once that pull request is merged, `next` returns step 2. When no step is open, the command prints nothing and exits with code 3.
 
-[kanso-runner](runner.md) explains how the runner picks, and the [Reference](reference.md) lists every option and field.
+Unlocked: a plan that works itself.
+
+**Continue?** [kanso-runner](runner.md) explains how the runner picks, and the [Reference](reference.md) lists every option and field.
