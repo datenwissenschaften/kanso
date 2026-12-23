@@ -1,6 +1,8 @@
 # Reference
 
-kanso-runner reads no configuration file and no environment variable. Everything it needs comes from its command-line options, and the plans themselves are its only state. The skill has no settings either: where it is installed and the activation block decide when it applies (see [Getting started](getting-started.md#install-the-skill)).
+Every dial, and there are few.
+
+kanso-runner reads no configuration file and no environment variable. Everything it needs comes from its command-line options, and the plans themselves are its only state. The skill has no settings either: where it is installed and the activation block decide when it applies (see [Getting started](getting-started.md#level-1-install-the-skill)).
 
 ## `kanso-runner next`
 

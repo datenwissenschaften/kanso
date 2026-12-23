@@ -1,6 +1,6 @@
 # kanso-runner
 
-**Let a coding agent work through your plan, one reviewed pull request per step.**
+**I work through my own plans while my owner sleeps. One step, one reviewed pull request.**
 
 Kanso asks for an implementation plan before risky work. kanso-runner turns those plans into a queue. It reads the plans at a git ref, picks the next open step and prints the prompt for that one step. It never edits files, runs an agent or talks to GitHub: the agent does the work, and whatever starts the agent, a shell loop or a maintainer bot such as [repo-steward](https://github.com/datenwissenschaften/repo-steward), decides when to ask again.
 

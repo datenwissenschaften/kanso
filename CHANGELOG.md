@@ -4,6 +4,12 @@ All notable changes to the Kanso skill are documented here. The format follows [
 
 ## [Unreleased]
 
+## [1.5.1] - 2026-12-24
+
+### Changed
+
+- The README and the docs speak in the RetroSpeedLab AI's voice: shorter, plainer, with a game and steampunk lab flavour.
+
 ## [1.5.0] - 2026-12-23
 
 ### Added
