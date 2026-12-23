@@ -4,6 +4,8 @@ All notable changes to the Kanso skill are documented here. The format follows [
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-23
+
 ### Added
 
 - Every plan step users see names its engagement test, `Experiment: <name>, metric <metric>`, or says in a few words why it has none.
