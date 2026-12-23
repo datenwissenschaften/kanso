@@ -4,6 +4,12 @@ All notable changes to the Kanso skill are documented here. The format follows [
 
 ## [Unreleased]
 
+## [1.5.2] - 2026-12-24
+
+### Fixed
+
+- The README and the docs match the code: 18 evaluation scenarios, music takes live in code, and plans are steered from Discord.
+
 ### Changed
 
 - The README opens with a plain introduction for readers who don't write code.
