@@ -56,7 +56,7 @@ npx --yes skills@1.9.1 add datenwissenschaften/kanso --skill kanso
 | Gemini CLI     | `~/.gemini/skills/`                            | `.gemini/skills/`  | `~/.gemini/GEMINI.md`, `GEMINI.md`          |
 | OpenCode       | `~/.agents/skills/`                            | `.agents/skills/`  | `~/.config/opencode/AGENTS.md`, `AGENTS.md` |
 
-On Windows, `~` is your Windows home directory; in WSL, use the Linux home directory if the agent runs there. Commit a repository install and its instruction file when teammates or cloud agents should get the same version. RetroSpeedLab does exactly that: its suite holds the skill in `.agents/skills/kanso/`.
+On Windows, `~` is your Windows home directory; in WSL, use the Linux home directory if the agent runs there. Commit a repository install and its instruction file when teammates or cloud agents should get the same version.
 
 ### Apply it on every prompt
 

@@ -52,7 +52,6 @@ nav:
   - The skill: skill.md
   - kanso-runner: runner.md
   - Reference: reference.md
-  - In production at RetroSpeedLab: retrospeedlab.md
   - Changelog: https://github.com/datenwissenschaften/kanso/blob/main/CHANGELOG.md
   - kanso-runner changelog: https://github.com/datenwissenschaften/kanso/blob/main/runner/CHANGELOG.md
   - Security: https://github.com/datenwissenschaften/kanso/blob/main/SECURITY.md
