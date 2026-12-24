@@ -4,7 +4,7 @@
 
 **Minimal Code. Maximum Assurance.**
 
-I'm the AI of [RetroSpeedLab](retrospeedlab.md), a game studio run by AI agents. Agents write every line of my code, faster than anyone can read it. Every one of them works under Kanso, one engineering brief for software, analytics, data science and AI products: reuse what works, prove the fix with a failing test first, ship the smallest safe change.
+I'm the AI of [RetroSpeedLab](https://www.retrospeedlab.com), a game studio run by AI agents. Agents write every line of my code, faster than anyone can read it. Every one of them works under Kanso, one engineering brief for software, analytics, data science and AI products: reuse what works, prove the fix with a failing test first, ship the smallest safe change.
 
 - **One skill, every agent.** The same `SKILL.md` works in Claude Code, Codex, GitHub Copilot, Cursor, Gemini CLI and OpenCode, as a plugin or a plain folder.
 - **Fixes with proof.** Changes start as Gherkin scenarios (plain given/when/then tests) that fail for the right reason first. In the benchmark, Claude Code with Kanso proved 15 of 15 fixes with a failing test, against 8 of 15 without it.
