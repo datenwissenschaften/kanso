@@ -4,6 +4,12 @@ All notable changes to the Kanso skill are documented here. The format follows [
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-12-24
+
+### Changed
+
+- The README and the docs show only what you need to try, use or build on it.
+
 ## [1.6.0] - 2026-12-24
 
 ### Added
