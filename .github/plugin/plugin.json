@@ -1,6 +1,6 @@
 {
   "name": "kanso",
-  "version": "1.5.2",
+  "version": "1.6.0",
   "description": "Opinionated engineering guidance for software, analytics, data science, and AI products.",
   "license": "MIT",
   "skills": "skills/"

@@ -4,6 +4,12 @@ All notable changes to the Kanso skill are documented here. The format follows [
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-12-24
+
+### Added
+
+- An equivalence class analysis once the project holds more than 100 tests in total: merge tests that cover the same class into one parameterized test step, keeping one representative per class plus its boundaries, and make the merged tests faster.
+
 ## [1.5.2] - 2026-12-24
 
 ### Fixed
