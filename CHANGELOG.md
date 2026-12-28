@@ -4,6 +4,10 @@ All notable changes to the Kanso skill are documented here. The format follows [
 
 ## [Unreleased]
 
+### Changed
+
+- The skill asks for a Go Task `Taskfile.yml` instead of a Makefile, so the same tasks run natively on Windows, Linux and macOS.
+
 ## [1.6.1] - 2026-12-24
 
 ### Changed
